@@ -1,0 +1,10 @@
+language,reference,negative,neutral,positive
+English,negative,5,2,2
+English,neutral,1,1,0
+English,positive,0,1,28
+French,negative,3,1,0
+French,neutral,2,0,0
+French,positive,1,0,33
+Pidgin or mixed,negative,12,6,0
+Pidgin or mixed,neutral,0,2,0
+Pidgin or mixed,positive,2,7,11
