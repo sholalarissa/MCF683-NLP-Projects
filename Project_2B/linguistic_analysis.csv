@@ -1,0 +1,16 @@
+Pidgin Word,BPE 1000,BPE 4000,BPE 8000,Multilingual BERT
+pikin,pikin,pikin,pikin,pi | ##kin
+waka,waka,waka,waka,wa | ##ka
+chop,chop,chop,chop,cho | ##p
+dem,dem,dem,dem,dem
+di,di,di,di,di
+wetin,we | t | in,we | t | in,we | t | in,wet | ##in
+una,u | na,u | na,una,una
+tell-am,tell | -am,tell | -am,tell | -am,tell | - | am
+giv-am,giv | -am,giv-am,giv-am,gi | ##v | - | am
+want-am,want-am,want-am,want-am,want | - | am
+small-small,small | - | small,small-small,small-small,small | - | small
+quick-quick,quick | - | quick,quick-quick,quick-quick,quick | - | quick
+palava,p | al | a | va,palava,palava,pala | ##va
+sabi,sabi,sabi,sabi,sa | ##bi
+wahala,wa | h | al | a,wa | hala,wa | hala,wa | ##hala
